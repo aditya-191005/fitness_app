@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Centered bold footsteps for adaptive launcher icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M31,54c0,-14.9 9,-27 9,-27s9,12.1 9,27s-4.05,27 -9,27s-9,-12.1 -9,-27z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M59,36c0,-14.9 9,-27 9,-27s9,12.1 9,27s-4.05,27 -9,27s-9,-12.1 -9,-27z" />
+</vector>
